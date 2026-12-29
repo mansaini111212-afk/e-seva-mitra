@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "147331202120",
+    "project_id": "e-seva-mitra-cc90b",
+    "storage_bucket": "e-seva-mitra-cc90b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147331202120:android:72ec1dba31dc38dfaf2c7d",
+        "android_client_info": {
+          "package_name": "com.esevamitra.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0yXxiP4GHcQ5bEb39o3RhzMukgaItH-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
